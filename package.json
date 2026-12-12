@@ -1,0 +1,23 @@
+
+{
+  "name": "shopledger",
+  "version": "0.8.4",
+  "private": true,
+  "description": "Internal wholesale & retail billing, inventory, and khata ledger for Corner Shop",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test && npm run check:modules",
+    "check": "node --check server.js",
+    "check:modules": "node -e \"['./config','./lib/store','./lib/tax','./lib/pricing','./lib/ledger','./lib/orders','./lib/invoice','./lib/reports','./routes/products','./routes/orders','./routes/customers','./routes/reports'].forEach(require); console.log('All ShopLedger modules loaded successfully.');\""
+  },
+  "author": "Rohit <rohit@shopledger.invalid>",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "express": "^4.21.2"
+  }
+}

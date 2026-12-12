@@ -1,0 +1,21 @@
+
+# Node.js dependencies
+node_modules/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment and secrets
+.env
+.env.*
+
+# npm debug logs
+npm-debug.log*
+
+# Backup files
+*.bak
+
+# Temporary database files
+data/*.tmp*
+data/*.tmp.*
